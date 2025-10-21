@@ -1,0 +1,80 @@
+/* div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  transition-property: width;
+  transition-duration: 2s;
+  transition-timing-function: linear;
+  transition-delay: 1s;
+}
+
+div:hover {
+  width: 300px;
+  
+  background-color: orange;
+} */
+
+.container {
+  position: relative;
+  width: 50%;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+ background-image: url(pic2.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+}
+
+.container:hover .overlay {
+  opacity: 1;
+}
+
+.text {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+:root{
+    --primary:red;
+    --text-size:30px;
+    --backcolor:green;
+}
+h1{
+    color: var(--primary);
+    font-size: var(--text-size);
+    background-color: var(--backcolor);
+}
+
+.footer{
+  width: 100%;
+  height: 130px;
+  background-color: aquamarine;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  padding-top: 60px;
+  color: deeppink;
+  font-weight: 900;
+}
